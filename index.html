@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Direktori UKM dan organisasi mahasiswa Ruang Kampus.">
+    <title>Ruang Kampus — Temukan ruang tumbuhmu</title>
+    <link rel="icon" href="../favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body id="beranda">
+    <!-- Ikon vektor dipakai ulang tanpa pustaka atau JavaScript. -->
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5"/></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol>
+      <symbol id="icon-sparkles" viewBox="0 0 24 24"><path d="m12 3-1.2 3.3L7.5 7.5l3.3 1.2L12 12l1.2-3.3 3.3-1.2-3.3-1.2L12 3ZM5 13l-.8 2.2L2 16l2.2.8L5 19l.8-2.2L8 16l-2.2-.8L5 13ZM19 14l-.7 1.8-1.8.7 1.8.7L19 19l.7-1.8 1.8-.7-1.8-.7L19 14Z"/></symbol>
+    </svg>
+
+    
+<header class="site-header">
+  <div class="container header-row">
+
+    <!-- LOGO -->
+    <a href="#beranda" class="brand">
+      <span class="brand-logo">
+        <img src="https://upload.wikimedia.org/wikipedia/id/thumb/9/99/Logo_UIN_Alauddin.png/250px-Logo_UIN_Alauddin.png" alt="Logo Ruang Kampus" width="60" height="60">
+      </span>
+      <span>
+        <strong>Ruang Kampus</strong>
+        <small>Temukan ruang tumbuhmu</small>
+      </span>
+    </a>
+
+    <!-- NAVIGASI DESKTOP -->
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      <a href="#beranda" class="current">Beranda</a>
+      <a href="#organisasi">Direktori</a>
+      <a href="#mengenal">Komunitas</a>
+      <a href="#tentang">Tentang</a>
+    </nav>
+
+    <a href="#organisasi" class="button header-cta">
+      Jelajahi UKM
+    </a>
+
+    <!-- HAMBURGER MOBILE -->
+    <details class="mobile-nav">
+      <summary aria-label="Buka menu navigasi">
+        <span class="hamburger-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </summary>
+
+      <nav aria-label="Navigasi mobile">
+        <a href="#beranda">Beranda</a>
+        <a href="#organisasi">Direktori UKM</a>
+        <a href="#mengenal">Komunitas</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#organisasi" class="mobile-cta">
+          Jelajahi UKM →
+        </a>
+      </nav>
+    </details>
+
+  </div>
+</header>
+
+
+    <main>
+      <section class="hero" aria-labelledby="judul-hero">
+        <div class="hero-grid-pattern" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <p class="hero-tag"><svg class="icon" aria-hidden="true"><use href="#icon-sparkles"/></svg> #MulaiDariKampus</p>
+            <h1 id="judul-hero">Temukan ruang<br><span>tumbuhmu.</span></h1>
+            <p class="hero-description">Jelajahi UKM dan organisasi mahasiswa, temukan komunitas yang sejalan, lalu ciptakan cerita terbaikmu selama di kampus.</p>
+            <a class="hero-search"></a>
+            <form class="hero-search" id="form-cari">
+  <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+  <input
+    id="cari-ukm"
+    type="search"
+    placeholder="Cari UKM, organisasi, atau minatmu..."
+    aria-label="Cari UKM"
+  >
+  <button class="button" type="submit">Cari</button>
+</form>
+            <div class="hero-invitation">
+  <span class="hero-dots" aria-hidden="true">
+    <i></i><i></i><i></i>
+  </span>
+  <strong>Ayo bergabung dengan kami</strong>
+</div>
+</div>
+
+<!-- FOTO SEBELAH KANAN -->
+<div class="hero-visual">
+  <div class="hero-photo-frame">
+    <img
+      src="fotoo.jpeg"
+      alt="Mahasiswa UKM UIN Alauddin Makassar"
+      class="hero-photo"
+    >
+  </div>
+</div>
+
+</div>
+          </div>
+        </div>
+        <svg class="hero-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 35c240 28 450-34 720-10 260 23 470 28 720-8v43H0Z"/></svg>
+      </section>
+
+      <section id="organisasi" class="directory section" aria-labelledby="judul-direktori">
+        <div class="container">
+          <div class="directory-heading">
+            <div>
+              <p class="eyebrow">Jelajahi komunitas</p>
+              <h2 class="section-title" id="judul-direktori">Ada tempat untuk<br> setiap <em>cerita.</em></h2>
+            </div>
+            <p class="section-description">Dari ruang diskusi hingga lapangan, temukan lingkungan yang membuat potensimu berkembang.</p>
+          </div>
+
+          <fieldset class="filters">
+            <legend class="visually-hidden">Filter kategori UKM</legend>
+            <label class="filter"><input type="radio" name="kategori" value="semua" checked><span>Semua</span></label>
+            <label class="filter"><input type="radio" name="kategori" value="akademik"><span>Akademik</span></label>
+            <label class="filter"><input type="radio" name="kategori" value="seni"><span>Seni &amp; Budaya</span></label>
+            <label class="filter"><input type="radio" name="kategori" value="olahraga"><span>Olahraga</span></label>
+            <label class="filter"><input type="radio" name="kategori" value="beladiri"><span>Bela &amp; Diri</span></label>
+          </fieldset>
+
+          <div class="cards">
+            <article class="card card-abu card-sports" data-kategori="olahraga" data-foto="fotoolahraga.jpeg" data-deskripsi="UKM Olahraga terbuka untuk mahasiswa yang ingin berlatih bersama, mengasah keterampilan, dan membangun sportivitas. Didalam UKM Olahraga terdiri dari beberapa cabang, yaitu: Basket, Voli, Bulutangkis, Catur, Futsal, Sepakbola, Takraw, dan Tenis Meja.">
+              <div class="card-art" data-mark="UO">
+                <img class="card-logo" src="ukm olahraga.jpeg" alt="Logo UKM Olahraga" width="100" height="100">
+              </div>
+              <div class="card-body">
+                <p class="category">Olahraga</p>
+                <h3>UKM Olahraga</h3>
+                <p class="description">Wadah bagi mahasiswa untuk berlatih berbagai cabang olahraga, membangun kerja sama tim, dan mengembangkan sportivitas.</p>
+                <button class="profile-button" type="button" aria-haspopup="dialog" aria-label="Lihat profil UKM Olahraga">Lihat profil <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+              </div>
+            </article>
+            <article class="card card-peach" data-kategori="seni" data-foto="esa.jpeg" data-deskripsi="UKM ini berdiri sejak tahun 1993.&#10; Lebih baik gila karna karya dari pada  waras tanpa karya.&#10; Setelah ini esok Apalagi?">
+              <div class="card-art" data-mark="HM">
+                <img class="card-logo" src="ukm senibudaya.jpeg" alt="Logo UKM Seni Budaya" width="100" height="100">
+              </div>
+              <div class="card-body">
+                <p class="category">Seni &amp; Budaya</p>
+                <h3>UKM Seni Budaya eSA</h3>
+                <p class="description">Tempat mahasiswa menyalurkan kreativitas, mengembangkan bakat seni, melestarikan budaya, dan menampilkan karya melalui berbagai kegiatan.</p>
+                <button class="profile-button" type="button" aria-haspopup="dialog" aria-label="Lihat profil UKM Musik Harmoni">Lihat profil <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+              </div>
+            </article>
+            <article class="card card-green" data-kategori="beladiri" data-foto="karate.jpeg" data-deskripsi="TERBUKA UNTUK UMUM!&#10; Jadwal latihan: Kamis dan Sabtu jam 15.30-17.30&#10; Daripada Saya Lebih Baik Kamu">
+               <div class="card-art" data-mark="HM">
+                <img class="card-logo" src="ukm karate.jpeg" alt="Logo UKM Karate" width="100" height="100">
+              </div>
+              <div class="card-body">
+                <p class="category">Bela &amp; Diri</p>
+                <h3>UKM Karate</h3>
+                <p class="description">Tempat mahasiswa mengembangkan kemampuan bela diri karate, melatih kedisiplinan, membangun mental yang kuat, dan menjunjung tinggi sportivitas.</p>
+                <button class="profile-button" type="button" aria-haspopup="dialog" aria-label="Lihat profil UKM Karate">Lihat profil <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+              </div>
+            </article>
+            <article class="card card-purple" data-kategori="akademik" data-foto="ritma.jpeg" data-deskripsi="UKM Riset, Keilmuan dan Kemitraan Masyarakat&#10; UIN ALAUDDIN MAKASSAR.&#10; SPIRITUAL | INTELEKTUAL | PROFESIONAL">
+              <div class="card-art" data-mark="RK">
+                <img class="card-logo" src="ukm ritma.jpeg" alt="Logo UKM Ritma" width="100" height="100">
+              </div>
+              <div class="card-body">
+                <p class="category">Akademik</p>
+                <h3>UKM Ritma</h3>
+                <p class="description">Wadah bagi mahasiswa untuk mengembangkan kreativitas, mengeksplorasi teknologi, serta menciptakan inovasi melalui kegiatan dan kompetisi.</p>
+                <button class="profile-button" type="button" aria-haspopup="dialog" aria-label="Lihat profil Robotika Kampus">Lihat profil <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+              </div>
+            </article>
+            <article class="card card-gold" data-kategori="beladiri" data-foto="taekwodo.jpeg" data-deskripsi="UKM Taekwondo merupakan wadah bagi mahasiswa yang memiliki minat dalam seni bela diri Taekwondo.&#10; Melalui UKM ini, mahasiswa dapat mempelajari teknik dasar, meningkatkan kedisiplinan, serta membangun rasa percaya diri.">
+              <div class="card-art" data-mark="RK">
+                <img class="card-logo" src="ukm taekwondo.jpeg" alt="Logo UKM Taekwondo" width="100" height="100">
+              </div>
+              <div class="card-body">
+                <p class="category">Bela &amp; Diri</p>
+                <h3>UKM Taekwondo</h3>
+                <p class="description">Komunitas bagi mahasiswa untuk mempelajari seni bela diri Taekwondo, meningkatkan ketangkasan, melatih disiplin, dan meraih prestasi.</p>
+                <button class="profile-button" type="button" aria-haspopup="dialog" aria-label="Lihat profil Pers Mahasiswa">Lihat profil <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+              </div>
+            </article>
+            <article class="card card-teal" data-kategori="beladiri" data-foto="silat.jpeg" data-deskripsi="UKM Tapak Suci merupakan organisasi mahasiswa yang menjadi wadah untuk mempelajari dan mengembangkan seni bela diri Tapak Suci.&#10; Kegiatan di dalamnya tidak hanya berfokus pada kemampuan bela diri, tetapi juga pembentukan karakter dan kedisiplinan.&#10; JADWAL LATIHAN RUTIN:&#10; SORE (SENIN, RABU, JUMAT, DAN AHAD.)">
+              <div class="card-art" data-mark="RK">
+                <img class="card-logo" src="ukm pencat silat tapak suci.jpeg" alt="Logo UKM Pencak Silat" width="100" height="100">
+              </div>
+              <div class="card-body">
+                <p class="category">Bela &amp; Diri</p>
+                <h3>UKM Pencak Silat & Tapak Suci</h3>
+                <p class="description">Wadah untuk mempelajari seni bela diri pencak silat, membangun keberanian, menjaga tradisi, serta menanamkan nilai kedisiplinan dan persaudaraan.</p>
+                <button class="profile-button" type="button" aria-haspopup="dialog" aria-label="Lihat profil Futsal Universitas">Lihat profil <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+
+<section class="section mengenal-section" id="mengenal">
+  <div class="container mengenal-layout">
+
+    <!-- Bagian kiri -->
+    <div class="mengenal-intro">
+      <span class="eyebrow">KENALI KOMUNITAS KAMPUS</span>
+
+      <h2>
+        Mengenal
+        <span>lebih dekat.</span>
+      </h2>
+
+      <p>
+        Datang, kenali, dan temukan ruang untuk
+        mengembangkan minat serta bakat bersama
+        komunitas pilihanmu.
+      </p>
+
+      <button type="button" class="mengenal-button" id="tampilkan-semua">
+  Jelajahi Semua UKM <span>→</span>
+</button>
+    
+    </div>
+
+    <!-- Bagian kanan -->
+    <div class="mengenal-list">
+
+      <article class="mengenal-item">
+        <img
+  src="ukm olahraga.jpeg"
+  alt="Logo UKM Olahraga"
+  class="mengenal-logo"
+>
+        <div class="mengenal-info">
+          <span>UKM OLAHRAGA</span>
+          <h3>UKM Olahraga</h3>
+          <p>Wadah pengembangan minat dan bakat di berbagai cabang olahraga.</p>
+        </div>
+        <a href="https://www.instagram.com/ukmolahraga_uin?cnvx=MTI1bDBvajV1ZW52cw=="
+           target="_blank" rel="noopener noreferrer"
+           class="mengenal-instagram"
+           aria-label="Kunjungi Instagram UKM Olahraga">→</a>
+      </article>
+
+      <article class="mengenal-item">
+        <img
+  src="ukm senibudaya.jpeg"
+  alt="Logo UKM Olahraga"
+  class="mengenal-logo"
+>
+        <div class="mengenal-info">
+          <span>UKM SENI & BUDAYA</span>
+          <h3>UKM Seni Budaya eSA</h3>
+          <p>Wadah kreativitas dan pengembangan seni serta budaya.</p>
+        </div>
+        <a href="https://www.instagram.com/ukmsbesa?fqnt=cGRhMHJ2emJxbjYw"
+           target="_blank" rel="noopener noreferrer"
+           class="mengenal-instagram"
+           aria-label="Kunjungi Instagram UKM Seni Budaya eSA">→</a>
+      </article>
+
+      <article class="mengenal-item">
+        <img
+  src="ukm karate.jpeg"
+  alt="Logo UKM Olahraga"
+  class="mengenal-logo"
+>
+        <div class="mengenal-info">
+          <span>UKM BELA DIRI</span>
+          <h3>UKM Karate</h3>
+          <p>Mengembangkan kemampuan bela diri, disiplin, dan sportivitas.</p>
+        </div>
+        <a href="https://www.instagram.com/blackpantherkarate_uinam?jplx=MXRiM2UwbDNhZGtoaQ=="
+           target="_blank" rel="noopener noreferrer"
+           class="mengenal-instagram"
+           aria-label="Kunjungi Instagram UKM Karate">→</a>
+      </article>
+
+      <article class="mengenal-item item-tambahan">
+        <img
+  src="ukm ritma.jpeg"
+  alt="Logo UKM Olahraga"
+  class="mengenal-logo"
+>
+        <div class="mengenal-info">
+          <span>UKM AKADEMIK</span>
+          <h3>UKM Ritma</h3>
+          <p>Ruang mahasiswa untuk mengembangkan minat dan kreativitas.</p>
+        </div>
+        <a href="https://www.instagram.com/ukmritmauinam?bqrl=MTF4dXZjajRmbTE0Nw=="
+           target="_blank" rel="noopener noreferrer"
+           class="mengenal-instagram"
+           aria-label="Kunjungi Instagram UKM Ritma">→</a>
+      </article>
+
+      <article class="mengenal-item item-tambahan">
+        <img
+  src="ukm taekwondo.jpeg"
+  alt="Logo UKM Olahraga"
+  class="mengenal-logo"
+>
+        <div class="mengenal-info">
+          <span>UKM BELA DIRI</span>
+          <h3>UKM Taekwondo</h3>
+          <p>Tempat belajar bela diri dan membangun kepercayaan diri.</p>
+        </div>
+        <a href="https://www.instagram.com/taekwondouinam?gwpx=MWRrZWw3d3hjZHYzZw=="
+           target="_blank" rel="noopener noreferrer"
+           class="mengenal-instagram"
+           aria-label="Kunjungi Instagram UKM Taekwondo">→</a>
+      </article>
+
+      <article class="mengenal-item item-tambahan">
+        <img
+  src="ukm pencat silat tapak suci.jpeg"
+  alt="Logo UKM Olahraga"
+  class="mengenal-logo"
+>
+        <div class="mengenal-info">
+          <span>UKM BELA DIRI</span>
+          <h3>UKM Pencak Silat & Tapak Suci</h3>
+          <p>Mengembangkan kemampuan bela diri dan nilai budaya.</p>
+        </div>
+        <a href="https://www.instagram.com/tapaksuciuinam18?avpt=OGFxN3MzOGxzMDV0"
+           target="_blank" rel="noopener noreferrer"
+           class="mengenal-instagram"
+           aria-label="Kunjungi Instagram UKM Pencak Silat dan Tapak Suci">→</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+      <section class="container section" id="tentang" aria-labelledby="judul-tentang">
+        <div class="callout">
+          <div class="callout-content">
+            <p class="callout-tag"><svg class="icon" aria-hidden="true"><use href="#icon-sparkles"/></svg> Giliranmu memulai</p>
+            <h2 id="judul-tentang">Kampus lebih seru<br>saat kita <em>terlibat.</em></h2>
+            <p>Satu keputusan kecil untuk bergabung hari ini bisa menjadi awal dari jejaring, pengalaman, dan cerita yang kamu bawa selamanya.</p>
+            <a class="button" href="#organisasi">Temukan komunitasmu <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+<dialog class="profile-dialog" id="profil-ukm">
+  <div class="dialog-banner">
+    <img
+      class="dialog-photo"
+      id="profil-foto"
+      alt=""
+      hidden
+    >
+    <span id="profil-inisial">UKM</span>
+  </div>
+
+  <p class="category" id="profil-kategori"></p>
+  <h2 id="profil-nama"></h2>
+  <p class="dialog-description" id="profil-deskripsi"></p>
+
+  <form method="dialog">
+    <button class="button" type="submit">Tutup</button>
+  </form>
+</dialog>
+
+
+    
+<footer class="footer" id="tentang">
+  <div class="footer-main">
+
+    <div class="footer-top">
+      <a href="#beranda" class="footer-logo">
+        ruang<span>.</span>kampus
+      </a>
+      <span class="footer-label">UIN Alauddin Makassar</span>
+    </div>
+
+    <div class="footer-middle">
+      <div class="footer-text">
+        <h2>Temukan komunitasmu.</h2>
+        <p>
+          Mulai cerita dan pengalaman baru
+          bersama UKM kampus.
+        </p>
+      </div>
+
+      <div class="footer-decoration">
+        <span>✳</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <nav class="footer-nav">
+        <a href="#beranda">Beranda</a>
+        <a href="#organisasi">Direktori</a>
+        <a href="#mengenal">Komunitas</a>
+        <a href="#tentang">Tentang</a>
+      </nav>
+    </div>
+
+  </div>
+
+  <div class="footer-credit">
+    <span>© 2026 Ruang Kampus</span>
+    <a href="#beranda">Kembali ke atas ↑</a>
+  </div>
+</footer>
+
+  </body>
+</html>
